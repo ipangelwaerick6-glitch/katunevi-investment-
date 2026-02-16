@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Katunevi Investment CC | Hookah Rentals</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0f0f0f;
+            color: white;
+        }
+        html{
+            scroll-behavior: smooth;
+        }
+        /* NAVBAR */
+        nav {
+            background-color: #000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+        }
+
+        nav h2 {
+            color: gold;
+            margin: 0;
+            font-size: 20px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+
+        /* HERO */
+        .hero {
+            text-align: center;
+            padding: 120px 20px;
+            background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+                        url('https://images.unsplash.com/photo-1607082350899-7e105aa886ae');
+            background-size: cover;
+            background-position: center;
+            animation: fadeIn 2s ease-in;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            padding: 12px 28px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            margin: 8px;
+        }
+
+        .gold-btn {
+            background-color: gold;
+            color: black;
+        }
+
+        .dark-btn {
+            background-color: #333;
+            color: white;
+            border: 1px solid gold;
+        }
+
+        /* SECTION */
+        .section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: gold;
+            margin-bottom: 30px;
+        }
+
+        /* PACKAGES */
+        .packages {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #1c1c1c;
+            padding: 25px;
+            width: 260px;
+            border-radius: 10px;
+            transition: 0.3s;
+            border: 1px solid #333;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: gold;
+        }
+
+        .card h3 {
+            color: gold;
+        }
+
+        /* FORM */
+        form {
+            max-width: 450px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        input, select {
+            padding: 12px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #000;
+            padding: 25px;
+            text-align: center;
+            font-size: 14px;
+            margin-top: 40px;
+        }
+
+        /* ANIMATION */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>Katunevi Investment CC</h2>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Premium Hookah Rental Services</h1>
+    <p>Luxury setups for events, parties & private functions in Windhoek</p>
+    <button class="btn gold-btn">Book Now</button>
+    <button class="btn dark-btn">View Packages</button>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+    <h2>Our Rental Packages</h2>
+
+    <div class="packages">
+        <div class="card">
+            <h3>Basic Package</h3>
+            <p>1 Hookah</p>
+            <p>2 Flavors</p>
+            <p>Charcoal Included</p>
+            <p><strong>N$350</strong></p>
+        </div>
+
+        <div class="card">
+            <h3>Party Package</h3>
+            <p>3 Hookahs</p>
+            <p>6 Flavors</p>
+            <p>Refill Charcoal</p>
+            <p><strong>N$900</strong></p>
+        </div>
+
+        <div class="card">
+            <h3>VIP Package</h3>
+            <p>5 Hookahs</p>
+            <p>Premium Flavors</p>
+            <p>LED Setup & Assistant</p>
+            <p><strong>N$1500</strong></p>
+        </div>
+    </div>
+</section>
+
+<!-- BOOKING -->
+<section class="section" id="booking">
+    <h2>Make a Booking</h2>
+
+  <form action="https://formspree.io/f/xqedqaqy" method="POST">
+        <input type="text" name="full_name" placeholder="Full Name" required>
+        <input type="tel" name="phone_number" placeholder="Phone Number" required>
+        <input type="date" name="booking_date" required>
+
+        <select name="package" required>
+            <option value="">Select Package</option>
+            <option value="Basic Package">Basic Package</option>
+            <option value="Party Package">Party Package</option>
+            <option value="VIP Package">VIP Package</option>
+        </select>
+
+        <button type="submit" class="btn gold-btn">Submit Booking</button>
+    </form>
+</section>
+
+ <!--CONTACT-->
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Windhoek, Namibia</p>
+    <p>📞 +264 85 770 8135</p>
+
+    <a href="https://wa.me/264857708135" target="_blank">
+        <button class="btn dark-btn">Chat on WhatsApp</button>
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Katunevi Investment CC. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+
